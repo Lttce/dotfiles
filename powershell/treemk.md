@@ -4,24 +4,10 @@
 
 ## 導入
 
-1. `treemk.ps1` の中身をコピーし、好きなフォルダに `treemk.ps1` として保存する。
-2. プロファイルを開く（なければ作る）。
-
-   ```powershell
-   if (!(Test-Path $PROFILE)) { New-Item -ItemType File -Path $PROFILE -Force }
-   notepad $PROFILE
-   ```
-
-3. 次の行を追加して保存し、PowerShell を開き直す。パスは保存先に合わせる。先頭の `.` とスペースも必要。
-
-   ```powershell
-   . "C:\tools\treemk.ps1"
-   ```
-
-「スクリプトの実行が無効」と出る場合は、次を実行して開き直す（会社のポリシーで固定されていると変更できない）。
+`treemk.ps1` を好きなフォルダに置く。`notepad $PROFILE` で次の行を追加し、PowerShell を開き直す。
 
 ```powershell
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+. "C:\tools\treemk.ps1"  # 置いた場所に合わせる
 ```
 
 ## 使い方
