@@ -1,13 +1,13 @@
 # treemk
 
-フォルダ構造を作り直すための `mkdir` コマンドを出力する。何も作成・変更しない。
+フォルダ構造を複製するための `mkdir` コマンドを出力する。
 
 ## 導入
 
-`$PROFILE` に追加して PowerShell を開き直す。
+PowerShell のプロファイル（`$PROFILE`）に以下を追加する。
 
 ```powershell
-. "C:\tools\treemk.ps1"
+. "C:\tools\treemk.ps1"  # 置いた場所に合わせる
 ```
 
 ## 使い方
