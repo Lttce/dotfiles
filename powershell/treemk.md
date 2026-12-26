@@ -4,7 +4,7 @@
 
 ## 導入
 
-`$PROFILE` に追加する。
+PowerShell のプロファイル（`$PROFILE`）に以下を追加する。
 
 ```powershell
 . "C:\tools\treemk.ps1"  # 置いた場所に合わせる
