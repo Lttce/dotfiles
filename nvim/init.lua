@@ -1,18 +1,25 @@
 -- style
 
 vim.opt.termguicolors = true
-vim.opt.number = true
 vim.opt.list = true
 
--- edit
+-- indent
 
-vim.cmd('set tabstop=4 shiftwidth=4 shiftround expandtab')
+vim.opt.tabstop = 4
+vim.opt.shiftwidth = 0 -- tabstop に合わせる
+vim.opt.shiftround = true
+vim.opt.expandtab = true
+
+-- search
+
 vim.opt.ignorecase = true
 vim.opt.smartcase = true
+
+-- file
+
 vim.opt.undofile = true
-vim.opt.swapfile = false
-vim.opt.mouse = ''
-vim.opt.clipboard = 'unnamedplus'
+
+-- keymap
 
 vim.keymap.set('i', 'jk', '<esc>')
 vim.keymap.set({ 'n', 'x' }, 'x', '"_x')
