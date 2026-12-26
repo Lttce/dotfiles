@@ -1,10 +1,29 @@
 -- style
 
 vim.opt.termguicolors = true
+vim.opt.list = true
 
--- edit
+-- indent
+
+vim.opt.tabstop = 4
+vim.opt.shiftwidth = 0 -- tabstop に合わせる
+vim.opt.shiftround = true
+vim.opt.expandtab = true
+
+-- search
+
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
+
+-- file
+
+vim.opt.undofile = true
+
+-- keymap
 
 vim.keymap.set('i', 'jk', '<esc>')
+vim.keymap.set({ 'n', 'x' }, 'x', '"_x')
+vim.keymap.set('t', '<esc>', '<C-\\><C-n>')
 
 -- 組み込みプラグインを無効化
 -- vim.g.loaded_netrw = 1
