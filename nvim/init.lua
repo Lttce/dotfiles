@@ -1,10 +1,22 @@
 -- style
 
 vim.opt.termguicolors = true
+vim.opt.number = true
+vim.opt.list = true
 
 -- edit
 
+vim.cmd('set tabstop=4 shiftwidth=4 shiftround expandtab')
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
+vim.opt.undofile = true
+vim.opt.swapfile = false
+vim.opt.mouse = ''
+vim.opt.clipboard = 'unnamedplus'
+
 vim.keymap.set('i', 'jk', '<esc>')
+vim.keymap.set({ 'n', 'x' }, 'x', '"_x')
+vim.keymap.set('t', '<esc>', '<C-\\><C-n>')
 
 -- 組み込みプラグインを無効化
 -- vim.g.loaded_netrw = 1
