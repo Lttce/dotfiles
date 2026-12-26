@@ -4,7 +4,7 @@
 
 ## 導入
 
-`treemk.ps1` を好きなフォルダに置く。`notepad $PROFILE` で次の行を追加し、PowerShell を開き直す。
+`$PROFILE` に追加する。
 
 ```powershell
 . "C:\tools\treemk.ps1"  # 置いた場所に合わせる
